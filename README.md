@@ -17,7 +17,3 @@
 
 ---
 
-### 📊 GitHub Stats
-<p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=manikmahardikaa&show_icons=true&theme=default" alt="manikmahardikaa stats" />
-</p>
